@@ -1,9 +1,9 @@
-# Smile & Spikes
+# The Curse of The Wise Tree
 
 Privacy Policy
 
 
-Developer SUHOR GAMES built the "Smile & Spikes" app as an Ad Supported app. This app is provided by at no cost and is intended for use as is:
+Developer SUHOR GAMES built "The Curse of The Wise Tree" app as an Ad Supported app. This app is provided by at no cost and is intended for use as is:
 
 This privacy policy is used to inform you regarding policies with the collection, use, and 
 disclosure of Personal Information if anyone decided to use this Service.
